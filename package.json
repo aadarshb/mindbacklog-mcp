@@ -1,0 +1,21 @@
+{
+  "name": "@mindbacklog/mcp",
+  "version": "1.0.2",
+  "description": "Official Model Context Protocol (MCP) wrapper for MindBacklog",
+  "main": "index.js",
+  "bin": {
+    "mcp": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "mindbacklog",
+    "ai",
+    "claude",
+    "model context protocol"
+  ],
+  "author": "MindBacklog",
+  "license": "MIT"
+}
